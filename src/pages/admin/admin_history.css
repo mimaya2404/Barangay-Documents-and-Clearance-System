@@ -1,0 +1,259 @@
+.admin-history-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  background: #ffffff;
+  border-radius: 1.25rem;
+  padding: 1.75rem;
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.1), 0 1px 3px rgba(139, 92, 246, 0.08);
+  border: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+.admin-history-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.admin-history-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.admin-history-card__header-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.admin-history-card__download-btn {
+  border: none;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  padding: 0.7rem 1.2rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+.admin-history-card__download-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(16, 185, 129, 0.4);
+}
+
+.admin-history-card__download-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.admin-history-card__header p {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.admin-history-card__header h2 {
+  margin: 0.25rem 0;
+}
+
+.admin-history-card__header span {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.admin-history-card__header button {
+  border: none;
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+  color: #ffffff;
+  padding: 0.7rem 1.2rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(139, 92, 246, 0.3);
+}
+
+.admin-history-card__header button:hover {
+  background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+  box-shadow: 0 4px 6px rgba(139, 92, 246, 0.4);
+  transform: translateY(-1px);
+}
+
+.admin-history-card__search-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.admin-history-card__filter-row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.admin-history-card__filter-select,
+.admin-history-card__filter-date {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  background: white;
+}
+
+.admin-history-card__date-filter {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.admin-history-card__date-mode-select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  background: white;
+  cursor: pointer;
+  min-width: 120px;
+}
+
+.admin-history-card__status-filters {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.admin-history-card__status-filters button {
+  border: 1px solid #e2e8f0;
+  background: transparent;
+  color: #0f172a;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.admin-history-card__status-filters button.active {
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+  color: #ffffff;
+  border-color: #8b5cf6;
+  box-shadow: 0 2px 4px rgba(139, 92, 246, 0.3);
+}
+
+.admin-history__table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+}
+
+.admin-history__table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-history__table-wrapper th,
+.admin-history__table-wrapper td {
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.admin-history__table-wrapper th {
+  background: #f8fafc;
+  font-weight: 700;
+}
+
+.admin-history__timestamp,
+.admin-history__processed {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.admin-history__status {
+  display: inline-block;
+  padding: 0.2rem 0.75rem;
+  border-radius: 999px;
+  font-weight: 700;
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.admin-history__placeholder {
+  border: 1px dashed #cbd5e1;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+  color: #475569;
+}
+
+.admin-history__placeholder--error {
+  border-color: #ef4444;
+  color: #991b1b;
+}
+
+.admin-history__summary {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 1.25rem;
+  background: linear-gradient(135deg, #f3e8ff 0%, #faf5ff 100%);
+  border-radius: 0.75rem;
+  border: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+.admin-history__summary-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.admin-history__summary-label {
+  font-size: 0.9rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.admin-history__summary-value {
+  font-size: 1.25rem;
+  color: #7c3aed;
+  font-weight: 700;
+}
+
+.status-pill {
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.status-pill--done {
+  background: rgba(16, 185, 129, 0.18);
+  color: #047857;
+}
+
+.status-pill--claimed {
+  background: rgba(16, 185, 129, 0.18);
+  color: #047857;
+}
+
+.status-pill--rejected {
+  background: rgba(248, 113, 113, 0.18);
+  color: #b91c1c;
+}
+
+.status-pill--no_arrival {
+  background: rgba(245, 158, 11, 0.18);
+  color: #92400e;
+}
+
+

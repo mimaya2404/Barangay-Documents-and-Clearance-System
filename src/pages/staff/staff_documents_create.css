@@ -1,0 +1,53 @@
+.staff-doc-form {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.staff-doc-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.staff-doc-form input,
+.staff-doc-form textarea,
+.staff-doc-form select {
+  border: 1px solid #cbd5f5;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.staff-doc-form button {
+  align-self: flex-start;
+  padding: 0.85rem 1.75rem;
+  border-radius: 0.75rem;
+  border: none;
+  background: #7c3aed;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.staff-doc-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.staff-doc-form__info {
+  color: #0369a1;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .staff-doc-form button {
+    width: 100%;
+    align-self: stretch;
+  }
+}
+

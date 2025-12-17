@@ -1,0 +1,102 @@
+.staff-todo__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.staff-todo__actions button {
+  padding: 6px 10px;
+}
+
+.staff-todo__actions .danger {
+  background: #ef4444;
+  color: #fff;
+}
+
+.purpose-button {
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  color: #111827;
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.purpose-button:hover {
+  border-color: #8b5cf6;
+  color: #6d28d9;
+  transform: translateY(-1px);
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.modal {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  width: min(480px, 90vw);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.modal h3 {
+  margin: 0 0 0.75rem;
+}
+
+.modal-purpose-text {
+  margin: 0 0 1rem;
+  white-space: pre-wrap;
+  color: #0f172a;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.modal-actions button {
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.modal-actions button.ghost {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+@media (max-width: 768px) {
+  .staff-todo__actions {
+    flex-direction: column;
+  }
+
+  .staff-todo__actions button {
+    width: 100%;
+  }
+
+  .modal {
+    width: 95vw;
+    padding: 1.25rem;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+
+  .modal-actions button {
+    width: 100%;
+  }
+}
+

@@ -1,0 +1,46 @@
+.staff-to-claim__actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.staff-to-claim__button--claimed {
+  border: none;
+  background: #047857;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.staff-to-claim__button--claimed:hover:not(:disabled) {
+  background: #065f46;
+}
+
+.staff-to-claim__button--claimed:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.staff-to-claim__button--no-arrival {
+  border: none;
+  background: #dc2626;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.staff-to-claim__button--no-arrival:hover:not(:disabled) {
+  background: #b91c1c;
+}
+
+.staff-to-claim__button--no-arrival:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+

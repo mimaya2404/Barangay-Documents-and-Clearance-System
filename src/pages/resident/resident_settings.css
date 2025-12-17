@@ -1,0 +1,206 @@
+.resident-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #f3e8ff 0%, #faf5ff 50%, #ffffff 100%);
+}
+
+.resident-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 2.5rem 1.5rem 3rem;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.resident-card {
+  width: 100%;
+  max-width: 100%;
+  background: #ffffff;
+  border-radius: 1.5rem;
+  box-shadow: 0 20px 40px rgba(139, 92, 246, 0.12), 0 4px 8px rgba(139, 92, 246, 0.08);
+  padding: 2.5rem 2.5rem;
+  border: 1px solid rgba(139, 92, 246, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.resident-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 24px 48px rgba(139, 92, 246, 0.15), 0 6px 12px rgba(139, 92, 246, 0.1);
+}
+
+.resident-settings__info {
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.resident-settings__form {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.resident-settings__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.resident-settings__grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.resident-settings__form input,
+.resident-settings__form select {
+  padding: 0.8rem 1rem;
+  border-radius: 0.85rem;
+  border: 1px solid #cbd5f5;
+  background: #f8fbff;
+  font-size: 0.95rem;
+}
+
+.resident-settings__actions {
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.resident-settings__actions button {
+  padding: 0.8rem 1.4rem;
+  border-radius: 0.85rem;
+  border: none;
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(139, 92, 246, 0.3);
+}
+
+.resident-settings__actions button:hover {
+  background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+  box-shadow: 0 4px 6px rgba(139, 92, 246, 0.4);
+  transform: translateY(-1px);
+}
+
+.resident-settings__password-section {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.resident-settings__password-form {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.resident-settings__password-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.resident-settings__password-form input {
+  padding: 0.8rem 1rem;
+  border-radius: 0.85rem;
+  border: 1px solid #cbd5f5;
+  background: #f8fbff;
+  font-size: 0.95rem;
+}
+
+.resident-settings__password-form button {
+  align-self: flex-end;
+  padding: 0.8rem 1.4rem;
+  border-radius: 0.85rem;
+  border: none;
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(139, 92, 246, 0.3);
+}
+
+.resident-settings__password-form button:hover {
+  background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+  box-shadow: 0 4px 6px rgba(139, 92, 246, 0.4);
+  transform: translateY(-1px);
+}
+
+.resident-settings__error {
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  color: #b91c1c;
+}
+
+.resident-settings__success {
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  color: #15803d;
+}
+
+.resident-settings__logout {
+  padding: 0.8rem 1.2rem;
+  border-radius: 0.85rem;
+  border: none;
+  background: #ef4444;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .resident-main {
+    padding: 1.5rem 1rem 2rem;
+  }
+
+  .resident-card {
+    padding: 1.5rem 1.25rem;
+    border-radius: 1.25rem;
+  }
+
+  .resident-settings__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .resident-settings__actions {
+    flex-direction: column;
+  }
+
+  .resident-settings__actions button {
+    width: 100%;
+  }
+
+  .resident-settings__password-form button {
+    width: 100%;
+    align-self: stretch;
+  }
+}
+
+@media (max-width: 480px) {
+  .resident-main {
+    padding: 1rem 0.75rem 1.5rem;
+  }
+
+  .resident-card {
+    padding: 1.25rem 1rem;
+    border-radius: 1rem;
+  }
+}
+

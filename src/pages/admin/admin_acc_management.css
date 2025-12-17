@@ -1,0 +1,218 @@
+.admin-panel__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.admin-panel__actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.admin-panel__actions button {
+  padding: 0.65rem 1.25rem;
+  border-radius: 0.75rem;
+  border: none;
+  background: #0f172a;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-panel__actions button:last-child {
+  background: #2563eb;
+}
+
+.admin-panel + .admin-panel {
+  margin-top: 2rem;
+}
+
+.admin-table__error {
+  color: #b91c1c;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.admin-staff-table__action {
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #cbd5f5;
+  background: transparent;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #0f172a;
+  cursor: pointer;
+  margin-right: 0.4rem;
+}
+
+.admin-staff-table__action:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.admin-staff-table__action--warn {
+  color: #92400e;
+  border-color: #fbbf24;
+  background: #fffbeb;
+}
+
+.admin-staff-table__action--danger {
+  color: #b91c1c;
+  border-color: #fecdd3;
+  background: #fff1f2;
+}
+
+.admin-row--banned {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.confirm-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.confirm-modal {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  max-width: 420px;
+  width: 90%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.confirm-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.confirm-modal__cancel {
+  background: #e2e8f0;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.confirm-modal__confirm {
+  background: #b91c1c;
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.admin-acc-tabs {
+  display: inline-flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.admin-acc-tab {
+  padding: 0.65rem 1.2rem;
+  border-radius: 0.75rem;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  font-weight: 700;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+.admin-acc-tab--active {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+.admin-filter-bar {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.admin-filter-bar input,
+.admin-filter-bar select {
+  padding: 0.65rem 0.9rem;
+  border-radius: 0.5rem;
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.admin-filter-info {
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  background: linear-gradient(135deg, #f3e8ff 0%, #faf5ff 100%);
+  border-left: 4px solid #8b5cf6;
+  border-radius: 0.5rem;
+  color: #7c3aed;
+  font-size: 0.95rem;
+}
+
+.admin-filter-info p {
+  margin: 0;
+}
+
+.admin-filter-info strong {
+  font-weight: 700;
+  color: #6d28d9;
+}
+
+@media (max-width: 768px) {
+  .admin-panel__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-panel__actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .admin-panel__actions button {
+    width: 100%;
+  }
+
+  .admin-acc-tabs {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .admin-acc-tab {
+    width: 100%;
+    text-align: center;
+  }
+
+  .admin-filter-bar {
+    flex-direction: column;
+  }
+
+  .admin-filter-bar input,
+  .admin-filter-bar select {
+    width: 100%;
+  }
+
+  .confirm-modal {
+    width: 95%;
+    padding: 1.25rem;
+  }
+
+  .confirm-modal__actions {
+    flex-direction: column;
+  }
+
+  .confirm-modal__cancel,
+  .confirm-modal__confirm {
+    width: 100%;
+  }
+}
+

@@ -1,0 +1,78 @@
+.staff-settings__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.staff-settings__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.staff-settings__form label,
+.staff-settings__password-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.staff-settings__form input,
+.staff-settings__password-form input {
+  border: 1px solid #cbd5f5;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+}
+
+.staff-settings__actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.staff-settings__actions button,
+.staff-settings__password-form button,
+.staff-settings__logout {
+  padding: 0.85rem 1.75rem;
+  border-radius: 0.75rem;
+  border: none;
+  background: #0f172a;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.staff-settings__password-section {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.staff-settings__password-form {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.staff-settings__error {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+.staff-settings__success {
+  color: #047857;
+  font-weight: 600;
+}
+
+.staff-settings__logout {
+  margin-top: 1.5rem;
+  background: transparent;
+  border: 1px solid #0f172a;
+  color: #0f172a;
+}
+
+

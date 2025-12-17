@@ -1,0 +1,41 @@
+<!doctype html>
+  <html>
+    <head>
+      <meta charset="UTF-8">
+      <title>dfghj</title>
+      <style>
+        body { font-family: 'Times New Roman', serif; margin: 40px; color: #1f2937; line-height: 1.7; }
+        h1 { text-align: center; letter-spacing: 0.12em; text-transform: uppercase; margin: 12px 0 4px; }
+        h2 { text-align: center; letter-spacing: 0.1em; text-transform: uppercase; margin: 12px 0; font-weight: 600; }
+        .header { text-align: center; color: #475569; font-size: 14px; white-space: pre-line; }
+        .meta { margin: 16px 0; color: #475569; }
+        .body-text { font-size: 16px; }
+        .footer { margin-top: 32px; font-size: 14px; }
+        .signature { margin-top: 32px; text-align: center; }
+        .accent-line { height: 2px; background: #000000; margin: 18px 0 26px; }
+      </style>
+    </head>
+    <body>
+      <div class="header">Republic of the Philippines · Province of Misamis Oriental · Municipality of Tagoloan</div>
+      <div class="accent-line"></div>
+      <h1 style="font-size: 24px;">dfghj</h1>
+      
+      <p>Date: December 14, 2025</p>
+      <p>To whom it may concern:</p>
+      <p class="body-text">This is to certify that <strong>[Name Here]</strong> is a bonafide resident of Barangay
+ Casinglot, Tagoloan, Misamis Oriental. The resident is in good standing and this document is issued upon request
+
+                                                         Marlon Bolanio
+</p>
+      <p class="body-text">This document is issued upon request.</p>
+      <div class="footer">
+        <p>Prepared by:</p>
+        <div class="signature">
+          <p style="margin-bottom:4px;">______________________________</p>
+          <p style="font-weight:700;">admin@example.com</p>
+          <p>Barangay Administrator</p>
+        </div>
+        <p style="margin-top:22px;">Issued by the Barangay for legitimate purposes.</p>
+      </div>
+    </body>
+  </html>

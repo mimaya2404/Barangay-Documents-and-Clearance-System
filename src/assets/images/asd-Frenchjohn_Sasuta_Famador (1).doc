@@ -1,0 +1,32 @@
+<!doctype html>
+  <html>
+    <head>
+      <meta charset="UTF-8">
+      <title>asd</title>
+      <style>
+        body { font-family: 'Times New Roman', serif; margin: 40px; color: #1f2937; line-height: 1.7; }
+        h1 { text-align: center; letter-spacing: 0.12em; text-transform: uppercase; margin: 12px 0 4px; font-family: 'Times New Roman', serif; }
+        h2 { text-align: center; letter-spacing: 0.1em; text-transform: uppercase; margin: 12px 0; font-weight: 600; font-family: 'Times New Roman', serif; }
+        .header { text-align: center; color: #475569; font-size: 14px; white-space: pre-line; font-family: 'Times New Roman', serif; }
+        .meta { margin: 16px 0; color: #475569; font-family: 'Times New Roman', serif; }
+        .body-text { font-size: 16px; white-space: pre-wrap; word-wrap: break-word; font-family: 'Times New Roman', serif; }
+        .body-content { font-size: 16px; white-space: pre-wrap; word-wrap: break-word; line-height: 1.7; font-family: 'Times New Roman', serif; }
+        .body-content p { margin: 0.5rem 0; font-family: 'Times New Roman', serif; }
+        .body-content div { margin: 0.5rem 0; font-family: 'Times New Roman', serif; }
+        .body-content span { display: inline-block; font-family: 'Times New Roman', serif; }
+        .footer { margin-top: 32px; font-size: 14px; font-family: 'Times New Roman', serif; }
+        p { font-family: 'Times New Roman', serif; }
+        .accent-line { border: none; border-top: 2px solid #000000; margin: 18px 0 26px; width: 100%; display: block; }
+      </style>
+    </head>
+    <body>
+      <table role="presentation" style="width:100%; border-collapse: collapse; margin-bottom: 10px; table-layout: fixed;"><tr><td style="width:80px; vertical-align: middle; text-align: left; padding-right: 8px;"></td><td style="vertical-align: middle; text-align: center;"><div class="header" style="font-size: 14px; text-align: center;">Republic of the Philippines · Province of Misamis Oriental · Municipality of Tagoloan</div></td><td style="width:80px; vertical-align: middle; text-align: right; padding-left: 8px;"></td></tr></table>
+      <hr class="accent-line" style="border:none; border-top:2px solid #000; margin:18px 0 26px; width:100%;" />
+      <h1 style="font-size: 24px;">asd</h1>
+      
+      <p>Date: December 15, 2025 at 1:40 AM</p>
+      <p>To whom it may concern:</p>
+      <div class="body-content">This is to certify that <strong>Frenchjohn Sasuta Famador</strong> is a bonafide resident of Barangay<br> Casinglot, Tagoloan, Misamis Oriental. The resident is in good standing and this document is issued upon request<br> for whatever legal purpose it may serve.</div>
+      <div class="footer"><p>Issued by the Barangay for legitimate purposes.</p></div>
+    </body>
+  </html>
